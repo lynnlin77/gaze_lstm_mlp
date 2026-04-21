@@ -1,0 +1,46 @@
+{
+  "config": {
+    "model": "both",
+    "episodes": 5000,
+    "epochs": 50,
+    "batch_size": 256,
+    "lr": 0.001,
+    "seq_len": 20,
+    "noise": 0.95,
+    "eval_episodes": 500,
+    "skip_train": false,
+    "seed": 42,
+    "output_dir": "results"
+  },
+  "dataset": {
+    "num_episodes": 5000,
+    "total_steps": 24366,
+    "teacher_success_rate": 1.0
+  },
+  "mlp": {
+    "best_val_acc": 0.7800123127436898,
+    "rollout_success_rate": 1.0,
+    "rollout_avg_steps": 4.51,
+    "robustness": {
+      "0.99": 1.0,
+      "0.95": 1.0,
+      "0.9": 1.0,
+      "0.8": 1.0,
+      "0.6": 1.0,
+      "0.4": 1.0
+    }
+  },
+  "lstm": {
+    "best_val_acc": 0.9106365332780427,
+    "rollout_success_rate": 1.0,
+    "rollout_avg_steps": 21.758,
+    "robustness": {
+      "0.99": 1.0,
+      "0.95": 1.0,
+      "0.9": 1.0,
+      "0.8": 1.0,
+      "0.6": 1.0,
+      "0.4": 1.0
+    }
+  }
+}
